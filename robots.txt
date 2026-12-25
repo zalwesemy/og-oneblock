@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zalwesemy.github.io/og-oneblock/sitemap.xml
